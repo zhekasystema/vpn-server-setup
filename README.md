@@ -27,7 +27,7 @@
 Сначала скачайте репозиторий:
 
 ```bash
-git clone https://github.com/jekfev/vpn-server-setup.git
+git clone https://github.com/zhekasystema/vpn-server-setup.git
 cd vpn-server-setup
 ```
 
@@ -133,4 +133,4 @@ journalctl -u xray -n 100 --no-pager
 
 ## Лицензия
 
-Лицензия пока не указана. Перед повторным использованием или распространением добавьте подходящую лицензию.
+[MIT](LICENSE). Свободно используйте и меняйте, сохраняя упоминание автора.
